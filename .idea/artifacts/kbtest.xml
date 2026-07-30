@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="kbtest">
+    <output-path>$PROJECT_DIR$/deployed/raw</output-path>
+    <root id="archive" name="kbtest-1.0.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" output-file-name="MANIFEST.MF" path="$PROJECT_DIR$/Application Descriptor" />
+      </element>
+      <element id="module-output" name="kbtest" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Nokia-MIDlet-Background-Event: pause
+MIDlet-Version: 1.0
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-Name: kbTestJava
+MIDlet-Vendor: zavorateam
+MIDlet-1: kbTestJava,,kbtest.KeyboardTestMIDlet
+MIDlet-Description: App for displaying and testing keyboard input on java devices. It is a simple MIDlet that shows the key codes of pressed keys and allows testing of different keyboard layouts.
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Jar-URL: kbtest-1.0.jar
+MIDlet-Permissions: javax.microedition.io.Connector.http,javax.microedition.io.Connector.file.write,javax.microedition.io.Connector.file.read
