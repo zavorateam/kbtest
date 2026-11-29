@@ -22,7 +22,6 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y shfmt
-
       - name: Apply repository formatter in an isolated runner
         run: ./quality fix
       - name: Package only the formatted files
