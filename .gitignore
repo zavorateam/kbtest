@@ -2,7 +2,4 @@ cf.cfg
 build/
 jar/
 j2me_compiler/
-sources.list
-manifest.mf
-classes/
-tmpclasses/
+.quality-tools/
